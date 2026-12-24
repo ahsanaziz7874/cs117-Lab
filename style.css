@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; margin: 0 auto; max-width: 40rem; padding: 1rem; background: #fff; color: #1c2430; line-height: 1.6; }
+header { border-bottom: 4px solid #1f5f8b; }
+h1, h2 { color: #1f5f8b; }
+.warning { border-left: 4px solid #c0392b; padding-left: .75rem; }
+@media (prefers-color-scheme: dark) {
+  body { background: #16191d; color: #e8e8e8; }
+  h1, h2 { color: #7fbbe3; }
+}
