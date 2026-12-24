@@ -18,7 +18,9 @@ for i in range(1, count + 1):
 
 storage_gb = ask_positive("Available storage in GB: ")
 speed_mbps = ask_positive("Speed in Mbps: ")
+copies = ask_positive("Number of backup copies: ", int)
 
+total_mb *= copies
 storage_mb = storage_gb * 1024
 seconds = (total_mb * 8) / speed_mbps
 
