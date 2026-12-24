@@ -1,6 +1,7 @@
 # CS-117 Open-Ended Lab: Campus Computer Lab Help Desk
 
 Name: Ahsan    Class: 2K26-CS16
+Repository: https://github.com/ahsanaziz7874/cs117-lab
 
 ## 1. Design and reasons
 - **Web page:** one plain HTML page and one stylesheet. Users only need reporting instructions, so no framework or server code is needed.
