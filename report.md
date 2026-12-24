@@ -9,10 +9,6 @@ Repository: https://github.com/ahsanaziz7874/cs117-lab
 - **Program:** one loop adds file sizes, one function rejects invalid input, and `if` statements check whether the backup fits. My own feature is multiple backup copies.
 
 ## 2. Browser evidence
-**200 (page loaded):**
-
-**404 (missing resource):**
-
 ![200 and 404 requests](network.png)
 
 The 404 was caused on purpose by linking to `missing-logo.png`, which does not exist. The server is not down: it received the request and replied "not found". If it were down, the browser could not connect and there would be no HTTP status at all.
@@ -57,4 +53,7 @@ The 404 was caused on purpose by linking to `missing-logo.png`, which does not e
 The starter data had two rows for D203, one with no status. I compared the rows, merged them and kept `Repair`, and made `device_id` the primary key. I would improve the help desk by adding an online form that saves problem reports into the database.
 
 ## Pull Request
+https://github.com/ahsanaziz7874/cs117-lab/pull/1
+
+No classmate comment received.
 
