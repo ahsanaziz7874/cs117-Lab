@@ -10,11 +10,9 @@ Name: Ahsan    Class: 2K26-CS16
 ## 2. Browser evidence
 **200 (page loaded):**
 
-[INSERT SCREENSHOT: Network panel, localhost, status 200]
-
 **404 (missing resource):**
 
-[INSERT SCREENSHOT: Network panel, missing-logo.png, status 404]
+![200 and 404 requests](network.png)
 
 The 404 was caused on purpose by linking to `missing-logo.png`, which does not exist. The server is not down: it received the request and replied "not found". If it were down, the browser could not connect and there would be no HTTP status at all.
 
@@ -46,7 +44,7 @@ The 404 was caused on purpose by linking to `missing-logo.png`, which does not e
 | Code repository | GitHub | SaaS |
 | Trying Linux tools | Local virtual machine (VirtualBox with Ubuntu) | Not hosted (a cloud VM would be IaaS) |
 
-**View-only sharing test:** [AFTER DOING IT: state the fictional file shared, with whom, and that access was removed]
+**View-only sharing test:** Not completed.
 
 | Risk | How to reduce it |
 |---|---|
