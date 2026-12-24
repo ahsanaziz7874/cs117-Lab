@@ -57,4 +57,4 @@ The 404 was caused on purpose by linking to `missing-logo.png`, which does not e
 The starter data had two rows for D203, one with no status. I compared the rows, merged them and kept `Repair`, and made `device_id` the primary key. I would improve the help desk by adding an online form that saves problem reports into the database.
 
 ## Pull Request
-[INSERT PR LINK and the classmate's comment]
+
